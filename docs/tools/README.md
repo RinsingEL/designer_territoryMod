@@ -6,6 +6,7 @@
 
 | 工具 | 说明 |
 | --- | --- |
+| [星图工作台](../../tools/observatory/README.md) | 在本机浏览策划原案、标注疑问、对比草稿与体验建筑阵列。 |
 | `code_process_viewer/` | 代码过程浏览与 Jigsaw 求解器回放工作台。 |
 | `TerraSense/` | 结构扫描、固定模板资产策展、语义审核与导出工具。 |
 | `structure_studio/` | 原创结构离线建模、体素预览、标记与验收证据。 |
